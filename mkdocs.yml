@@ -24,6 +24,7 @@ nav:
   - 软件定义汽车:
       - 主题综述: software-defined-vehicle/index.md
       - 总览 Liotou 2026: software-defined-vehicle/notes/liotou2026rise.md
+      - E/E 架构 Jiang 2024: software-defined-vehicle/notes/jiang2024ee.md
       - 虚拟化 Wen 2024: software-defined-vehicle/notes/wen2024virtualization.md
       - 联合仿真 Li 2026: software-defined-vehicle/notes/li2026modular.md
       - AI ADAS Vishnoi 2026: software-defined-vehicle/notes/vishnoi2026driven.md
