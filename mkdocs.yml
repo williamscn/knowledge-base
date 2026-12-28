@@ -1,0 +1,35 @@
+site_name: 知识库
+site_description: 按主题整理的文献研究与论文精读笔记
+theme:
+  name: material
+  language: zh
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      toggle: {icon: material/weather-night, name: 深色模式}
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      toggle: {icon: material/weather-sunny, name: 浅色模式}
+  features:
+    - navigation.sections
+    - navigation.top
+    - search.suggest
+    - content.code.copy
+markdown_extensions:
+  - tables
+  - toc:
+      permalink: true
+nav:
+  - 首页: index.md
+  - 软件定义汽车:
+      - 主题综述: software-defined-vehicle/index.md
+      - 总览 Liotou 2026: software-defined-vehicle/notes/liotou2026rise.md
+      - 虚拟化 Wen 2024: software-defined-vehicle/notes/wen2024virtualization.md
+      - 联合仿真 Li 2026: software-defined-vehicle/notes/li2026modular.md
+      - AI ADAS Vishnoi 2026: software-defined-vehicle/notes/vishnoi2026driven.md
+      - 数字孪生建模 Pfeiffer 2026: software-defined-vehicle/notes/pfeiffer2026modeling.md
+      - 缺全文清单: software-defined-vehicle/missing-fulltext.md
+extra_css:
+  - assets/extra.css
+extra_javascript:
+  - assets/extra.js
