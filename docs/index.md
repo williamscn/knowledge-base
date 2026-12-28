@@ -4,9 +4,9 @@
 
 <div class="kb-stats">
 <div class="kb-stat"><b>1</b><span>主题</span></div>
-<div class="kb-stat"><b>5</b><span>已精读论文</span></div>
-<div class="kb-stat"><b>3</b><span>缺合法全文</span></div>
-<div class="kb-stat"><b>100%</b><span>OA 全文</span></div>
+<div class="kb-stat"><b>6</b><span>已精读论文</span></div>
+<div class="kb-stat"><b>2</b><span>缺合法全文</span></div>
+<div class="kb-stat"><b>2</b><span>OA 候选待下载</span></div>
 </div>
 
 <input id="kb-filter" type="search" placeholder="🔍 筛选论文：虚拟化 / OTA / 数字孪生 / 安全…">
@@ -21,6 +21,7 @@
 <div class="kb-card"><h3><a href="software-defined-vehicle/notes/li2026modular/">模块化参考架构与联合仿真</a></h3><div class="kb-meta">Li et al. · 2026 · 全文精读</div><span class="kb-tag">联合仿真</span><span class="kb-tag">SiL</span><p>四模块可替换架构加 OMNeT++/SUMO/Veins 联合仿真试验台。</p></div>
 <div class="kb-card"><h3><a href="software-defined-vehicle/notes/vishnoi2026driven/">AI 驱动 ADAS 与安全保障</a></h3><div class="kb-meta">Vishnoi et al. · 2026 · 全文精读</div><span class="kb-tag">AI</span><span class="kb-tag">ADAS</span><span class="kb-tag">功能安全</span><p>可信部署靠 SOTIF、场景验证与全生命周期治理闭环。</p></div>
 <div class="kb-card"><h3><a href="software-defined-vehicle/notes/pfeiffer2026modeling/">汽车数字孪生建模语言综述</a></h3><div class="kb-meta">Pfeiffer et al. · 2026 · 全文精读</div><span class="kb-tag">数字孪生</span><span class="kb-tag">建模</span><p>as-operated 表示最有价值，模型与工具集成是落地瓶颈。</p></div>
+<div class="kb-card"><h3><a href="software-defined-vehicle/notes/jiang2024ee/">E/E 架构与 SDV 关键技术</a></h3><div class="kb-meta">Jiang · 2024 · SAE · 全文精读</div><span class="kb-tag">E/E架构</span><span class="kb-tag">zonal</span><span class="kb-tag">HPC</span><p>区域化加中央 HPC 是 SDV 最合适的底座，混合架构是量产过渡的现实路径。</p></div>
 </div>
 
-阅读顺序：总览 → 虚拟化 → 联合仿真 → AI 安全 → 数字孪生。
+阅读顺序：总览 → E/E 架构 → 虚拟化 → 联合仿真 → AI 安全 → 数字孪生。
